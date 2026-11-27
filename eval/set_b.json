@@ -1,0 +1,56 @@
+[
+ {
+  "resume_text": "Built LLM applications with retrieval-augmented generation, vector databases and prompt engineering in Python. 1 year of experience.",
+  "relevant_titles": [
+   "Generative AI Engineer",
+   "NLP Engineer"
+  ]
+ },
+ {
+  "resume_text": "Computer vision graduate. OpenCV, PyTorch, object detection and image segmentation. Deployed models on edge devices.",
+  "relevant_titles": [
+   "Computer Vision Engineer",
+   "Machine Learning Engineer"
+  ]
+ },
+ {
+  "resume_text": "Mobile developer, 1 year. Flutter, Dart, Firebase and REST APIs. Published two apps on the Play Store.",
+  "relevant_titles": [
+   "Flutter Mobile Developer"
+  ]
+ },
+ {
+  "resume_text": "Mathematics graduate. Time series, statistics, NumPy and Python. Interested in financial risk modelling.",
+  "relevant_titles": [
+   "Quantitative Analyst",
+   "Junior Data Scientist"
+  ]
+ },
+ {
+  "resume_text": "Football analytics enthusiast. Python, pandas, SQL and data visualization. Analysed match event data to study possession and pressing.",
+  "relevant_titles": [
+   "Sports Data Analyst",
+   "Data Analyst Intern"
+  ]
+ },
+ {
+  "resume_text": "Cloud engineer, 4 years. AWS, Terraform, Linux, Docker and CI/CD pipelines.",
+  "relevant_titles": [
+   "Cloud DevOps Engineer",
+   "MLOps Engineer"
+  ]
+ },
+ {
+  "resume_text": "QA engineer. Selenium, pytest, test automation, CI/CD and Python.",
+  "relevant_titles": [
+   "QA Automation Engineer"
+  ]
+ },
+ {
+  "resume_text": "Data science graduate working on weather and rainfall forecasting with machine learning, time series and geospatial data.",
+  "relevant_titles": [
+   "Research Associate, Climate Analytics",
+   "Junior Data Scientist"
+  ]
+ }
+]

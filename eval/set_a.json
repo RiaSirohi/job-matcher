@@ -1,0 +1,46 @@
+[
+ {
+  "resume_text": "Final-year CS student. Python, pandas, SQL, Excel. Built dashboards in Power BI for a college project. Looking for an internship in data analytics.",
+  "relevant_titles": [
+   "Data Analyst Intern",
+   "Business Intelligence Analyst",
+   "Junior Data Scientist"
+  ],
+  "max_job_years": 1
+ },
+ {
+  "resume_text": "3 years as a backend developer. Python, FastAPI, PostgreSQL, REST APIs, Docker. Built payment APIs for an e-commerce site.",
+  "relevant_titles": [
+   "Backend Developer",
+   "Full Stack Developer"
+  ]
+ },
+ {
+  "resume_text": "Data engineer with 3 years of experience. Spark, Airflow, SQL and Python ETL pipelines on AWS.",
+  "relevant_titles": [
+   "Data Engineer",
+   "MLOps Engineer"
+  ]
+ },
+ {
+  "resume_text": "ML engineer, 3 years. PyTorch, Docker, Kubernetes, MLflow, CI/CD. Deploys models to production and monitors them.",
+  "relevant_titles": [
+   "MLOps Engineer",
+   "Machine Learning Engineer"
+  ]
+ },
+ {
+  "resume_text": "NLP researcher. Fine-tuned BERT with Hugging Face transformers and PyTorch for text classification and named entity recognition. 2 years of experience.",
+  "relevant_titles": [
+   "NLP Engineer",
+   "Generative AI Engineer"
+  ]
+ },
+ {
+  "resume_text": "Frontend developer, 2 years. React, TypeScript, JavaScript, CSS. Focus on accessibility and page performance.",
+  "relevant_titles": [
+   "Frontend Developer",
+   "Full Stack Developer"
+  ]
+ }
+]

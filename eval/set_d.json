@@ -1,0 +1,20 @@
+[
+ {"resume_text": "Recent B.Sc. graduate in statistics with no professional experience. R and Python, regression and hypothesis testing. Seeking an entry-level analyst position.",
+  "relevant_titles": ["Data Analyst Intern", "Junior Data Scientist", "Business Intelligence Analyst"],
+  "max_job_years": 1},
+ {"resume_text": "Final-semester student building a portfolio of NLP projects with Hugging Face and PyTorch. Looking for a first role.",
+  "relevant_titles": ["Generative AI Engineer", "Junior Data Scientist", "Research Associate, Climate Analytics"],
+  "max_job_years": 1},
+ {"resume_text": "Eight years in DevOps and cloud infrastructure: AWS, Terraform, Kubernetes, CI/CD. Leads a team of five engineers.",
+  "relevant_titles": ["Cloud DevOps Engineer", "MLOps Engineer"],
+  "min_job_years": 3},
+ {"resume_text": "Based in Bengaluru and not willing to relocate. Python and Spark data pipelines with Airflow, 3 years of experience.",
+  "relevant_titles": ["Data Engineer", "MLOps Engineer"],
+  "location": "Bengaluru"},
+ {"resume_text": "Open only to remote positions. Frontend developer with React and TypeScript, one year of experience.",
+  "relevant_titles": ["Frontend Developer"],
+  "location": "Remote"},
+ {"resume_text": "Fresh graduate in Pune looking for work only in Pune. Python and SQL, small projects with pandas and a sales dashboard.",
+  "relevant_titles": ["Data Analyst Intern", "Research Associate, Climate Analytics"],
+  "max_job_years": 1, "location": "Pune"}
+]

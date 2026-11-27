@@ -1,0 +1,65 @@
+[
+ {
+  "resume_text": "Fresher with no work experience. Completed an online deep learning course and a few Kaggle notebooks in Python. Looking for my first job in AI or data.",
+  "relevant_titles": [
+   "Junior Data Scientist",
+   "Data Analyst Intern",
+   "Research Associate, Climate Analytics"
+  ],
+  "max_job_years": 1
+ },
+ {
+  "resume_text": "Five years as a mechanical engineer. Learning Python and SQL through online courses and built one small sales dashboard. Want to move into data analytics.",
+  "relevant_titles": [
+   "Data Analyst Intern",
+   "Business Intelligence Analyst",
+   "Junior Data Scientist"
+  ],
+  "max_job_years": 1
+ },
+ {
+  "resume_text": "Trained CNNs on satellite images, built sklearn pipelines, and tried some LLM prompting on the side. Comfortable with ML and DL in Python.",
+  "relevant_titles": [
+   "Computer Vision Engineer",
+   "Research Associate, Climate Analytics",
+   "Machine Learning Engineer"
+  ]
+ },
+ {
+  "resume_text": "Seven years in data science. Led modelling projects end to end, mentored junior scientists, ran A/B experiments and presented results to executives.",
+  "relevant_titles": [
+   "Senior Data Scientist",
+   "Machine Learning Engineer"
+  ],
+  "min_job_years": 3
+ },
+ {
+  "resume_text": "Worked with product managers to define KPIs and ran A/B tests. Strong SQL and Python for analysing user behaviour in an app.",
+  "relevant_titles": [
+   "AI Product Analyst",
+   "Business Intelligence Analyst"
+  ]
+ },
+ {
+  "resume_text": "Full stack developer: React and Node.js with MongoDB. Also built a small recommender with scikit-learn as a side project.",
+  "relevant_titles": [
+   "Full Stack Developer",
+   "Frontend Developer"
+  ]
+ },
+ {
+  "resume_text": "I like data and building things with Python.",
+  "relevant_titles": [
+   "Data Analyst Intern",
+   "Junior Data Scientist"
+  ]
+ },
+ {
+  "resume_text": "Based in Mumbai and only open to jobs in Mumbai. SQL, Excel, Power BI and Tableau reporting experience.",
+  "relevant_titles": [
+   "Business Intelligence Analyst",
+   "Junior Data Scientist"
+  ],
+  "location": "Mumbai"
+ }
+]

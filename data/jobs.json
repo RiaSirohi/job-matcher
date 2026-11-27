@@ -1,0 +1,1420 @@
+[
+ {
+  "title": "Machine Learning Engineer",
+  "company": "Nimbus Analytics",
+  "location": "Pune",
+  "description": "Build and deploy ML models for demand forecasting. Work with Python, PyTorch and scikit-learn, and ship models as APIs on AWS.",
+  "skills": [
+   "Python",
+   "PyTorch",
+   "scikit-learn",
+   "AWS",
+   "SQL"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "Junior Data Scientist",
+  "company": "Orbit Retail",
+  "location": "Mumbai",
+  "description": "Analyse customer behaviour, build churn and recommendation models, and present findings to business teams. Strong pandas and statistics foundation expected.",
+  "skills": [
+   "Python",
+   "pandas",
+   "statistics",
+   "scikit-learn",
+   "SQL"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Data Engineer",
+  "company": "StreamLine Systems",
+  "location": "Bengaluru",
+  "description": "Design ETL pipelines that move data from APIs and databases into a warehouse. Use Spark, Airflow and SQL, and keep pipelines reliable and monitored.",
+  "skills": [
+   "Python",
+   "Spark",
+   "Airflow",
+   "SQL",
+   "ETL"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "NLP Engineer",
+  "company": "Lexica AI",
+  "location": "Remote",
+  "description": "Fine-tune and evaluate language models for text classification and entity extraction. Experience with Hugging Face transformers and PyTorch required.",
+  "skills": [
+   "Python",
+   "NLP",
+   "Hugging Face",
+   "PyTorch",
+   "transformers"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "Backend Developer",
+  "company": "CartWheel",
+  "location": "Noida",
+  "description": "Build REST APIs for an e-commerce platform using Python and FastAPI with PostgreSQL. Write tests and review code.",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "PostgreSQL",
+   "REST",
+   "Docker"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Business Intelligence Analyst",
+  "company": "Finlytics",
+  "location": "Mumbai",
+  "description": "Build dashboards in Power BI and Tableau, write complex SQL queries, and turn raw data into weekly reports for finance leadership.",
+  "skills": [
+   "SQL",
+   "Power BI",
+   "Tableau",
+   "Excel",
+   "reporting"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Computer Vision Engineer",
+  "company": "SightLab",
+  "location": "Hyderabad",
+  "description": "Develop object detection and segmentation models for industrial inspection using PyTorch and OpenCV, and optimise them for edge devices.",
+  "skills": [
+   "Python",
+   "OpenCV",
+   "PyTorch",
+   "deep learning",
+   "computer vision"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "Data Analyst Intern",
+  "company": "Brightpath",
+  "location": "Pune",
+  "description": "Support the analytics team with data cleaning, exploratory analysis and simple dashboards. Great first role for students learning Python and SQL.",
+  "skills": [
+   "Python",
+   "SQL",
+   "Excel",
+   "pandas",
+   "visualization"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "MLOps Engineer",
+  "company": "Deployly",
+  "location": "Bengaluru",
+  "description": "Automate training and deployment pipelines for ML models. Work with Docker, Kubernetes, CI/CD and model monitoring on cloud platforms.",
+  "skills": [
+   "Docker",
+   "Kubernetes",
+   "CI/CD",
+   "Python",
+   "MLflow"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "Frontend Developer",
+  "company": "Pixelforge",
+  "location": "Remote",
+  "description": "Build responsive web interfaces with React and TypeScript, work closely with designers, and improve page performance and accessibility.",
+  "skills": [
+   "React",
+   "TypeScript",
+   "JavaScript",
+   "CSS",
+   "HTML"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Full Stack Developer",
+  "company": "LaunchPad",
+  "location": "Noida",
+  "description": "Own features end to end across a React frontend and a Node.js backend with MongoDB. Ship quickly in a small startup team.",
+  "skills": [
+   "React",
+   "Node.js",
+   "MongoDB",
+   "JavaScript",
+   "REST"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "Generative AI Engineer",
+  "company": "Cortex Labs",
+  "location": "Bengaluru",
+  "description": "Build LLM applications with retrieval-augmented generation, vector databases and tool-calling agents. Evaluate quality and reduce hallucinations.",
+  "skills": [
+   "Python",
+   "LLM",
+   "RAG",
+   "vector databases",
+   "prompt engineering"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Flutter Mobile Developer",
+  "company": "AppNest",
+  "location": "Pune",
+  "description": "Build cross-platform mobile apps in Flutter and Dart, integrate REST APIs and Firebase, and publish to the app stores.",
+  "skills": [
+   "Flutter",
+   "Dart",
+   "Firebase",
+   "REST",
+   "mobile"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Quantitative Analyst",
+  "company": "Meridian Capital",
+  "location": "Mumbai",
+  "description": "Build statistical and time-series models for risk and trading research. Strong mathematics and Python required.",
+  "skills": [
+   "Python",
+   "statistics",
+   "time series",
+   "mathematics",
+   "NumPy"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "Cloud DevOps Engineer",
+  "company": "SkyBridge",
+  "location": "Hyderabad",
+  "description": "Manage AWS infrastructure with Terraform, build CI/CD pipelines, and keep services secure, observable and cost-efficient.",
+  "skills": [
+   "AWS",
+   "Terraform",
+   "CI/CD",
+   "Linux",
+   "Docker"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "Research Associate, Climate Analytics",
+  "company": "Terra Institute",
+  "location": "Pune",
+  "description": "Apply machine learning to weather and rainfall data for forecasting and early-warning systems. Work with satellite and time-series datasets.",
+  "skills": [
+   "Python",
+   "machine learning",
+   "time series",
+   "geospatial",
+   "data analysis"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Sports Data Analyst",
+  "company": "Pitchside Analytics",
+  "location": "Remote",
+  "description": "Analyse tracking and event data from football matches to measure possession, pressing and player movement, and build visual reports for coaches.",
+  "skills": [
+   "Python",
+   "pandas",
+   "data visualization",
+   "sports analytics",
+   "SQL"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "QA Automation Engineer",
+  "company": "TestForge",
+  "location": "Noida",
+  "description": "Write automated test suites with Selenium and pytest, integrate them into CI, and help developers catch bugs early.",
+  "skills": [
+   "Python",
+   "Selenium",
+   "pytest",
+   "CI/CD",
+   "testing"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Senior Data Scientist",
+  "company": "Quantix",
+  "location": "Bengaluru",
+  "description": "Lead modelling projects from problem framing to production. Mentor junior scientists, run experiments and communicate results to executives.",
+  "skills": [
+   "Python",
+   "machine learning",
+   "statistics",
+   "experimentation",
+   "leadership"
+  ],
+  "min_experience_years": 5
+ },
+ {
+  "title": "AI Product Analyst",
+  "company": "Helio Health",
+  "location": "Remote",
+  "description": "Define metrics for AI-powered features, analyse user behaviour with SQL and Python, and work with engineers to improve model quality.",
+  "skills": [
+   "SQL",
+   "Python",
+   "product analytics",
+   "A/B testing",
+   "metrics"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Machine Learning Engineer",
+  "company": "Kestrel Data",
+  "location": "Pune",
+  "description": "Build and deploy machine learning models for forecasting and personalization, and serve them through APIs. Around 1 year of relevant experience is preferred. Mentorship and learning budgets are provided.",
+  "skills": [
+   "Python",
+   "PyTorch",
+   "scikit-learn",
+   "AWS",
+   "SQL",
+   "Spark"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Machine Learning Engineer",
+  "company": "Meridian Capital",
+  "location": "Bengaluru",
+  "description": "Build and deploy machine learning models for forecasting and personalization, and serve them through APIs. Around 1 year of relevant experience is preferred. Mentorship and learning budgets are provided.",
+  "skills": [
+   "Python",
+   "PyTorch",
+   "scikit-learn",
+   "SQL",
+   "Docker"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Machine Learning Engineer",
+  "company": "Brightpath",
+  "location": "Pune",
+  "description": "Train, evaluate and productionize ML models, working closely with data engineers and product teams. Around 1 year of relevant experience is preferred. You will work in a small, collaborative team.",
+  "skills": [
+   "Python",
+   "PyTorch",
+   "scikit-learn",
+   "AWS",
+   "SQL"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Machine Learning Engineer",
+  "company": "SkyBridge",
+  "location": "Pune",
+  "description": "Build and deploy machine learning models for forecasting and personalization, and serve them through APIs. Around 1 year of relevant experience is preferred. Mentorship and learning budgets are provided.",
+  "skills": [
+   "Python",
+   "PyTorch",
+   "scikit-learn",
+   "AWS",
+   "SQL",
+   "MLflow"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Junior Data Scientist",
+  "company": "Helio Health",
+  "location": "Mumbai",
+  "description": "Analyse customer data, build churn and recommendation models, and present findings to business teams. Freshers and final-year graduates are welcome. Mentorship and learning budgets are provided.",
+  "skills": [
+   "Python",
+   "pandas",
+   "statistics",
+   "scikit-learn"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Junior Data Scientist",
+  "company": "Lexica AI",
+  "location": "Hyderabad",
+  "description": "Support senior scientists with data cleaning, feature engineering and model prototyping. Freshers and final-year graduates are welcome. Mentorship and learning budgets are provided.",
+  "skills": [
+   "Python",
+   "pandas",
+   "statistics",
+   "scikit-learn",
+   "SQL"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Junior Data Scientist",
+  "company": "Northwind Digital",
+  "location": "Mumbai",
+  "description": "Support senior scientists with data cleaning, feature engineering and model prototyping. Around 1 year of relevant experience is preferred. Mentorship and learning budgets are provided.",
+  "skills": [
+   "Python",
+   "statistics",
+   "scikit-learn",
+   "SQL"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Junior Data Scientist",
+  "company": "Paperplane",
+  "location": "Pune",
+  "description": "Support senior scientists with data cleaning, feature engineering and model prototyping. Around 1 year of relevant experience is preferred. The role includes regular code and design reviews.",
+  "skills": [
+   "Python",
+   "pandas",
+   "statistics",
+   "scikit-learn",
+   "SQL",
+   "Tableau"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Data Engineer",
+  "company": "Zenith Labs",
+  "location": "Pune",
+  "description": "Build reliable batch and streaming data pipelines and keep them monitored and cost-efficient. Around 2 years of relevant experience is preferred. We value clear communication and curiosity.",
+  "skills": [
+   "Python",
+   "Spark",
+   "Airflow",
+   "SQL",
+   "ETL",
+   "dbt"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "Data Engineer",
+  "company": "Bluepeak Systems",
+  "location": "Remote",
+  "description": "Build reliable batch and streaming data pipelines and keep them monitored and cost-efficient. Prior experience owning projects end to end is expected. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "Python",
+   "Spark",
+   "Airflow",
+   "SQL",
+   "ETL",
+   "AWS"
+  ],
+  "min_experience_years": 4
+ },
+ {
+  "title": "Data Engineer",
+  "company": "CartWheel",
+  "location": "Remote",
+  "description": "Build reliable batch and streaming data pipelines and keep them monitored and cost-efficient. Around 1 year of relevant experience is preferred. We value clear communication and curiosity.",
+  "skills": [
+   "Python",
+   "Spark",
+   "Airflow",
+   "SQL",
+   "ETL",
+   "dbt"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Data Engineer",
+  "company": "Mosaic Software",
+  "location": "Pune",
+  "description": "Design and maintain ETL pipelines that move data from APIs and databases into a warehouse. Around 3 years of relevant experience is preferred. The role includes regular code and design reviews.",
+  "skills": [
+   "Python",
+   "Spark",
+   "Airflow",
+   "ETL",
+   "dbt"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "NLP Engineer",
+  "company": "Quantix",
+  "location": "Pune",
+  "description": "Build search and summarisation features on top of transformer models and measure their quality. Around 1 year of relevant experience is preferred. You will present your work to non-technical stakeholders.",
+  "skills": [
+   "Python",
+   "NLP",
+   "Hugging Face",
+   "PyTorch",
+   "transformers",
+   "LLM"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "NLP Engineer",
+  "company": "Quillstack",
+  "location": "Hyderabad",
+  "description": "Build search and summarisation features on top of transformer models and measure their quality. Around 2 years of relevant experience is preferred. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "Python",
+   "NLP",
+   "Hugging Face",
+   "PyTorch",
+   "transformers"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "NLP Engineer",
+  "company": "Ironleaf",
+  "location": "Pune",
+  "description": "Fine-tune and evaluate language models for text classification and entity extraction. Around 2 years of relevant experience is preferred. The role includes regular code and design reviews.",
+  "skills": [
+   "Python",
+   "NLP",
+   "Hugging Face",
+   "PyTorch",
+   "transformers",
+   "spaCy"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "NLP Engineer",
+  "company": "SkyBridge",
+  "location": "Pune",
+  "description": "Build search and summarisation features on top of transformer models and measure their quality. Around 3 years of relevant experience is preferred. You will work in a small, collaborative team.",
+  "skills": [
+   "Python",
+   "NLP",
+   "Hugging Face",
+   "transformers"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "Backend Developer",
+  "company": "Pixelforge",
+  "location": "Mumbai",
+  "description": "Build REST APIs and background services for a growing platform, with tests and code reviews. Around 3 years of relevant experience is preferred. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "PostgreSQL",
+   "REST",
+   "Docker"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "Backend Developer",
+  "company": "Greenfield AI",
+  "location": "Remote",
+  "description": "Design database schemas and APIs in Python and keep services fast, secure and well monitored. Freshers and final-year graduates are welcome. You will present your work to non-technical stakeholders.",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "PostgreSQL",
+   "REST",
+   "Docker"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Backend Developer",
+  "company": "Vantage Insights",
+  "location": "Remote",
+  "description": "Design database schemas and APIs in Python and keep services fast, secure and well monitored. Around 3 years of relevant experience is preferred. The role includes regular code and design reviews.",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "PostgreSQL",
+   "Docker",
+   "Redis"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "Backend Developer",
+  "company": "Brightpath",
+  "location": "Pune",
+  "description": "Build REST APIs and background services for a growing platform, with tests and code reviews. Around 2 years of relevant experience is preferred. We value clear communication and curiosity.",
+  "skills": [
+   "Python",
+   "FastAPI",
+   "PostgreSQL",
+   "REST",
+   "Docker",
+   "Kubernetes"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "Business Intelligence Analyst",
+  "company": "Orchard Retail",
+  "location": "Pune",
+  "description": "Own reporting for a business unit and help teams define metrics and trust their numbers. Freshers and final-year graduates are welcome. We value clear communication and curiosity.",
+  "skills": [
+   "SQL",
+   "Tableau",
+   "Excel",
+   "reporting"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Business Intelligence Analyst",
+  "company": "Fieldnote",
+  "location": "Remote",
+  "description": "Own reporting for a business unit and help teams define metrics and trust their numbers. Around 2 years of relevant experience is preferred. You will present your work to non-technical stakeholders.",
+  "skills": [
+   "SQL",
+   "Power BI",
+   "Tableau",
+   "Excel",
+   "reporting",
+   "data modeling"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "Business Intelligence Analyst",
+  "company": "Tandem Cloud",
+  "location": "Hyderabad",
+  "description": "Own reporting for a business unit and help teams define metrics and trust their numbers. Around 2 years of relevant experience is preferred. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "Power BI",
+   "Tableau",
+   "Excel",
+   "reporting"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "Business Intelligence Analyst",
+  "company": "LaunchPad",
+  "location": "Bengaluru",
+  "description": "Build dashboards, write complex SQL queries and turn raw data into weekly reports for leadership. Freshers and final-year graduates are welcome. Mentorship and learning budgets are provided.",
+  "skills": [
+   "SQL",
+   "Power BI",
+   "Tableau",
+   "Excel",
+   "DAX"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Computer Vision Engineer",
+  "company": "Helio Health",
+  "location": "Mumbai",
+  "description": "Train and evaluate deep learning models on image and video data and deploy them to production. Around 3 years of relevant experience is preferred. The role includes regular code and design reviews.",
+  "skills": [
+   "Python",
+   "OpenCV",
+   "PyTorch",
+   "deep learning",
+   "computer vision"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "Computer Vision Engineer",
+  "company": "Bluepeak Systems",
+  "location": "Mumbai",
+  "description": "Develop object detection and segmentation models for industrial inspection and optimise them for edge devices. Around 1 year of relevant experience is preferred. Mentorship and learning budgets are provided.",
+  "skills": [
+   "Python",
+   "OpenCV",
+   "PyTorch",
+   "deep learning",
+   "computer vision"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Computer Vision Engineer",
+  "company": "AppNest",
+  "location": "Mumbai",
+  "description": "Train and evaluate deep learning models on image and video data and deploy them to production. Around 1 year of relevant experience is preferred. We value clear communication and curiosity.",
+  "skills": [
+   "Python",
+   "OpenCV",
+   "PyTorch",
+   "deep learning",
+   "computer vision"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Computer Vision Engineer",
+  "company": "Orbit Retail",
+  "location": "Noida",
+  "description": "Train and evaluate deep learning models on image and video data and deploy them to production. Around 1 year of relevant experience is preferred. You will present your work to non-technical stakeholders.",
+  "skills": [
+   "Python",
+   "OpenCV",
+   "PyTorch",
+   "deep learning",
+   "computer vision",
+   "TensorRT"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Data Analyst Intern",
+  "company": "Bluepeak Systems",
+  "location": "Mumbai",
+  "description": "Learn on the job by answering business questions with SQL and Python under mentor guidance. Freshers and final-year graduates are welcome. Mentorship and learning budgets are provided.",
+  "skills": [
+   "SQL",
+   "Excel",
+   "pandas",
+   "visualization",
+   "Tableau"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Data Analyst Intern",
+  "company": "Orchard Retail",
+  "location": "Hyderabad",
+  "description": "Support the analytics team with data cleaning, exploratory analysis and simple dashboards. Freshers and final-year graduates are welcome. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "Python",
+   "SQL",
+   "Excel",
+   "pandas",
+   "visualization"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Data Analyst Intern",
+  "company": "Mosaic Software",
+  "location": "Mumbai",
+  "description": "Learn on the job by answering business questions with SQL and Python under mentor guidance. Freshers and final-year graduates are welcome. You will present your work to non-technical stakeholders.",
+  "skills": [
+   "Python",
+   "SQL",
+   "Excel",
+   "pandas",
+   "visualization",
+   "statistics"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Data Analyst Intern",
+  "company": "Vantage Insights",
+  "location": "Pune",
+  "description": "Learn on the job by answering business questions with SQL and Python under mentor guidance. Freshers and final-year graduates are welcome. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "Python",
+   "SQL",
+   "Excel",
+   "pandas",
+   "visualization",
+   "Tableau"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "MLOps Engineer",
+  "company": "Pixelforge",
+  "location": "Noida",
+  "description": "Build the platform that lets data scientists ship models safely, with CI/CD and observability. Prior experience owning projects end to end is expected. The role includes regular code and design reviews.",
+  "skills": [
+   "Docker",
+   "Kubernetes",
+   "CI/CD",
+   "Python",
+   "MLflow"
+  ],
+  "min_experience_years": 4
+ },
+ {
+  "title": "MLOps Engineer",
+  "company": "Quillstack",
+  "location": "Noida",
+  "description": "Automate training and deployment pipelines for ML models and monitor them in production. Prior experience owning projects end to end is expected. Mentorship and learning budgets are provided.",
+  "skills": [
+   "Kubernetes",
+   "CI/CD",
+   "Python",
+   "MLflow"
+  ],
+  "min_experience_years": 4
+ },
+ {
+  "title": "MLOps Engineer",
+  "company": "Cobalt Works",
+  "location": "Mumbai",
+  "description": "Automate training and deployment pipelines for ML models and monitor them in production. Around 2 years of relevant experience is preferred. Mentorship and learning budgets are provided.",
+  "skills": [
+   "Docker",
+   "Kubernetes",
+   "CI/CD",
+   "Python",
+   "MLflow",
+   "Terraform"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "MLOps Engineer",
+  "company": "Kestrel Data",
+  "location": "Pune",
+  "description": "Build the platform that lets data scientists ship models safely, with CI/CD and observability. Around 3 years of relevant experience is preferred. You will present your work to non-technical stakeholders.",
+  "skills": [
+   "Docker",
+   "Kubernetes",
+   "CI/CD",
+   "Python",
+   "MLflow"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "Frontend Developer",
+  "company": "Ledgerline",
+  "location": "Pune",
+  "description": "Build responsive web interfaces with React, work closely with designers and improve page performance. Around 3 years of relevant experience is preferred. Mentorship and learning budgets are provided.",
+  "skills": [
+   "React",
+   "TypeScript",
+   "JavaScript",
+   "CSS",
+   "HTML"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "Frontend Developer",
+  "company": "Greenfield AI",
+  "location": "Noida",
+  "description": "Build responsive web interfaces with React, work closely with designers and improve page performance. Freshers and final-year graduates are welcome. The role includes regular code and design reviews.",
+  "skills": [
+   "React",
+   "TypeScript",
+   "JavaScript",
+   "CSS",
+   "HTML"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Frontend Developer",
+  "company": "Tandem Cloud",
+  "location": "Bengaluru",
+  "description": "Turn designs into accessible, well-tested user interfaces and maintain a shared component library. Freshers and final-year graduates are welcome. You will work in a small, collaborative team.",
+  "skills": [
+   "React",
+   "TypeScript",
+   "JavaScript",
+   "CSS",
+   "HTML",
+   "accessibility"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Frontend Developer",
+  "company": "Quillstack",
+  "location": "Bengaluru",
+  "description": "Build responsive web interfaces with React, work closely with designers and improve page performance. Freshers and final-year graduates are welcome. You will work in a small, collaborative team.",
+  "skills": [
+   "React",
+   "TypeScript",
+   "CSS",
+   "HTML",
+   "Next.js"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Full Stack Developer",
+  "company": "Lumen Analytics",
+  "location": "Bengaluru",
+  "description": "Ship product features quickly across the stack in a small startup team. Around 3 years of relevant experience is preferred. You will present your work to non-technical stakeholders.",
+  "skills": [
+   "React",
+   "Node.js",
+   "MongoDB",
+   "JavaScript",
+   "REST"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "Full Stack Developer",
+  "company": "Greenfield AI",
+  "location": "Remote",
+  "description": "Ship product features quickly across the stack in a small startup team. Prior experience owning projects end to end is expected. Mentorship and learning budgets are provided.",
+  "skills": [
+   "React",
+   "Node.js",
+   "MongoDB",
+   "JavaScript",
+   "REST",
+   "AWS"
+  ],
+  "min_experience_years": 4
+ },
+ {
+  "title": "Full Stack Developer",
+  "company": "AppNest",
+  "location": "Pune",
+  "description": "Own features end to end across a React frontend and a Node.js backend with a document database. Prior experience owning projects end to end is expected. You will present your work to non-technical stakeholders.",
+  "skills": [
+   "Node.js",
+   "MongoDB",
+   "JavaScript",
+   "REST",
+   "Docker"
+  ],
+  "min_experience_years": 4
+ },
+ {
+  "title": "Full Stack Developer",
+  "company": "CartWheel",
+  "location": "Remote",
+  "description": "Own features end to end across a React frontend and a Node.js backend with a document database. Around 2 years of relevant experience is preferred. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "React",
+   "Node.js",
+   "MongoDB",
+   "JavaScript",
+   "REST"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "Generative AI Engineer",
+  "company": "Aurora Tech",
+  "location": "Mumbai",
+  "description": "Build LLM applications with retrieval-augmented generation, vector databases and tool-calling agents. Around 1 year of relevant experience is preferred. You will present your work to non-technical stakeholders.",
+  "skills": [
+   "Python",
+   "RAG",
+   "vector databases",
+   "prompt engineering"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Generative AI Engineer",
+  "company": "Paperplane",
+  "location": "Pune",
+  "description": "Design prompts and evaluation sets, reduce hallucinations and ship AI features to real users. Around 1 year of relevant experience is preferred. Mentorship and learning budgets are provided.",
+  "skills": [
+   "Python",
+   "LLM",
+   "RAG",
+   "vector databases",
+   "prompt engineering"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Generative AI Engineer",
+  "company": "Vantage Insights",
+  "location": "Noida",
+  "description": "Build LLM applications with retrieval-augmented generation, vector databases and tool-calling agents. Around 2 years of relevant experience is preferred. We value clear communication and curiosity.",
+  "skills": [
+   "Python",
+   "LLM",
+   "RAG",
+   "vector databases",
+   "prompt engineering",
+   "LangChain"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "Generative AI Engineer",
+  "company": "Quillstack",
+  "location": "Bengaluru",
+  "description": "Design prompts and evaluation sets, reduce hallucinations and ship AI features to real users. Around 3 years of relevant experience is preferred. Mentorship and learning budgets are provided.",
+  "skills": [
+   "Python",
+   "LLM",
+   "RAG",
+   "vector databases",
+   "prompt engineering",
+   "FastAPI"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "Flutter Mobile Developer",
+  "company": "CartWheel",
+  "location": "Remote",
+  "description": "Build cross-platform mobile apps in Flutter and Dart, integrate REST APIs and publish to the app stores. Freshers and final-year graduates are welcome. You will work in a small, collaborative team.",
+  "skills": [
+   "Flutter",
+   "Dart",
+   "Firebase",
+   "REST",
+   "mobile"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Flutter Mobile Developer",
+  "company": "Pitchside Analytics",
+  "location": "Hyderabad",
+  "description": "Develop and maintain a consumer mobile app, with a focus on smooth animations and offline support. Around 2 years of relevant experience is preferred. You will present your work to non-technical stakeholders.",
+  "skills": [
+   "Flutter",
+   "Firebase",
+   "REST",
+   "mobile",
+   "Provider"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "Flutter Mobile Developer",
+  "company": "Pixelforge",
+  "location": "Hyderabad",
+  "description": "Build cross-platform mobile apps in Flutter and Dart, integrate REST APIs and publish to the app stores. Around 3 years of relevant experience is preferred. You will present your work to non-technical stakeholders.",
+  "skills": [
+   "Flutter",
+   "Dart",
+   "Firebase",
+   "REST",
+   "mobile",
+   "Provider"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "Flutter Mobile Developer",
+  "company": "TestForge",
+  "location": "Pune",
+  "description": "Build cross-platform mobile apps in Flutter and Dart, integrate REST APIs and publish to the app stores. Freshers and final-year graduates are welcome. You will work in a small, collaborative team.",
+  "skills": [
+   "Flutter",
+   "Dart",
+   "Firebase",
+   "REST",
+   "mobile"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Quantitative Analyst",
+  "company": "Pitchside Analytics",
+  "location": "Bengaluru",
+  "description": "Research and backtest quantitative strategies and communicate results to portfolio managers. Around 1 year of relevant experience is preferred. Mentorship and learning budgets are provided.",
+  "skills": [
+   "Python",
+   "statistics",
+   "time series",
+   "mathematics",
+   "NumPy",
+   "risk modelling"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Quantitative Analyst",
+  "company": "Deployly",
+  "location": "Remote",
+  "description": "Research and backtest quantitative strategies and communicate results to portfolio managers. Around 1 year of relevant experience is preferred. You will work in a small, collaborative team.",
+  "skills": [
+   "Python",
+   "statistics",
+   "time series",
+   "mathematics",
+   "NumPy",
+   "SQL"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Quantitative Analyst",
+  "company": "Cortex Labs",
+  "location": "Bengaluru",
+  "description": "Build statistical and time-series models for risk and trading research. Around 2 years of relevant experience is preferred. We value clear communication and curiosity.",
+  "skills": [
+   "Python",
+   "statistics",
+   "time series",
+   "mathematics",
+   "NumPy"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "Quantitative Analyst",
+  "company": "Lumen Analytics",
+  "location": "Pune",
+  "description": "Build statistical and time-series models for risk and trading research. Around 2 years of relevant experience is preferred. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "statistics",
+   "time series",
+   "mathematics",
+   "NumPy"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "Cloud DevOps Engineer",
+  "company": "Greenfield AI",
+  "location": "Pune",
+  "description": "Improve reliability and cost efficiency of cloud workloads and lead incident reviews. Around 3 years of relevant experience is preferred. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "AWS",
+   "Terraform",
+   "CI/CD",
+   "Linux",
+   "Docker",
+   "Prometheus"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "Cloud DevOps Engineer",
+  "company": "Paperplane",
+  "location": "Remote",
+  "description": "Improve reliability and cost efficiency of cloud workloads and lead incident reviews. Prior experience owning projects end to end is expected. The role includes regular code and design reviews.",
+  "skills": [
+   "AWS",
+   "Terraform",
+   "CI/CD",
+   "Linux",
+   "Docker",
+   "Kubernetes"
+  ],
+  "min_experience_years": 5
+ },
+ {
+  "title": "Cloud DevOps Engineer",
+  "company": "Deployly",
+  "location": "Hyderabad",
+  "description": "Manage cloud infrastructure with Terraform, build CI/CD pipelines and keep services secure and observable. Prior experience owning projects end to end is expected. You will work in a small, collaborative team.",
+  "skills": [
+   "AWS",
+   "Terraform",
+   "CI/CD",
+   "Linux",
+   "Docker"
+  ],
+  "min_experience_years": 5
+ },
+ {
+  "title": "Cloud DevOps Engineer",
+  "company": "Pitchside Analytics",
+  "location": "Mumbai",
+  "description": "Improve reliability and cost efficiency of cloud workloads and lead incident reviews. Prior experience owning projects end to end is expected. Mentorship and learning budgets are provided.",
+  "skills": [
+   "Terraform",
+   "CI/CD",
+   "Linux",
+   "Docker"
+  ],
+  "min_experience_years": 5
+ },
+ {
+  "title": "Research Associate, Climate Analytics",
+  "company": "Quantix",
+  "location": "Pune",
+  "description": "Work with satellite and time-series datasets to model climate risk and publish findings. Freshers and final-year graduates are welcome. We value clear communication and curiosity.",
+  "skills": [
+   "Python",
+   "machine learning",
+   "time series",
+   "geospatial",
+   "data analysis",
+   "GIS"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Research Associate, Climate Analytics",
+  "company": "Quillstack",
+  "location": "Pune",
+  "description": "Work with satellite and time-series datasets to model climate risk and publish findings. Around 1 year of relevant experience is preferred. You will work in a small, collaborative team.",
+  "skills": [
+   "Python",
+   "machine learning",
+   "geospatial",
+   "data analysis",
+   "xarray"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Research Associate, Climate Analytics",
+  "company": "Tandem Cloud",
+  "location": "Hyderabad",
+  "description": "Apply machine learning to weather and rainfall data for forecasting and early-warning systems. Around 1 year of relevant experience is preferred. We value clear communication and curiosity.",
+  "skills": [
+   "Python",
+   "machine learning",
+   "time series",
+   "geospatial",
+   "data analysis",
+   "statistics"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Research Associate, Climate Analytics",
+  "company": "Finlytics",
+  "location": "Mumbai",
+  "description": "Apply machine learning to weather and rainfall data for forecasting and early-warning systems. Freshers and final-year graduates are welcome. You will work in a small, collaborative team.",
+  "skills": [
+   "Python",
+   "machine learning",
+   "time series",
+   "geospatial",
+   "data analysis",
+   "xarray"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "Sports Data Analyst",
+  "company": "Ledgerline",
+  "location": "Remote",
+  "description": "Build visual reports and models that help coaches and scouts make decisions from match data. Around 1 year of relevant experience is preferred. We value clear communication and curiosity.",
+  "skills": [
+   "Python",
+   "pandas",
+   "data visualization",
+   "sports analytics",
+   "SQL"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Sports Data Analyst",
+  "company": "Paperplane",
+  "location": "Pune",
+  "description": "Build visual reports and models that help coaches and scouts make decisions from match data. Around 1 year of relevant experience is preferred. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "Python",
+   "pandas",
+   "data visualization",
+   "sports analytics"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Sports Data Analyst",
+  "company": "Greenfield AI",
+  "location": "Bengaluru",
+  "description": "Analyse tracking and event data from football matches to measure possession, pressing and player movement. Around 1 year of relevant experience is preferred. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "Python",
+   "pandas",
+   "data visualization",
+   "sports analytics",
+   "SQL"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Sports Data Analyst",
+  "company": "SkyBridge",
+  "location": "Remote",
+  "description": "Build visual reports and models that help coaches and scouts make decisions from match data. Freshers and final-year graduates are welcome. You will present your work to non-technical stakeholders.",
+  "skills": [
+   "Python",
+   "data visualization",
+   "sports analytics",
+   "SQL"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "QA Automation Engineer",
+  "company": "Quillstack",
+  "location": "Noida",
+  "description": "Own the test strategy for a product area, from API checks to end-to-end browser tests. Freshers and final-year graduates are welcome. We value clear communication and curiosity.",
+  "skills": [
+   "Python",
+   "Selenium",
+   "pytest",
+   "CI/CD",
+   "testing"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "QA Automation Engineer",
+  "company": "Nimbus Analytics",
+  "location": "Bengaluru",
+  "description": "Write automated test suites, integrate them into CI and help developers catch bugs early. Around 3 years of relevant experience is preferred. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "Python",
+   "Selenium",
+   "pytest",
+   "CI/CD",
+   "testing"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "QA Automation Engineer",
+  "company": "Redwood Labs",
+  "location": "Hyderabad",
+  "description": "Write automated test suites, integrate them into CI and help developers catch bugs early. Freshers and final-year graduates are welcome. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "Python",
+   "Selenium",
+   "pytest",
+   "CI/CD",
+   "testing",
+   "Docker"
+  ],
+  "min_experience_years": 0
+ },
+ {
+  "title": "QA Automation Engineer",
+  "company": "Meridian Capital",
+  "location": "Bengaluru",
+  "description": "Own the test strategy for a product area, from API checks to end-to-end browser tests. Around 1 year of relevant experience is preferred. You will work in a small, collaborative team.",
+  "skills": [
+   "Python",
+   "Selenium",
+   "pytest",
+   "CI/CD",
+   "testing"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "Senior Data Scientist",
+  "company": "Tandem Cloud",
+  "location": "Noida",
+  "description": "Lead modelling projects from problem framing to production and mentor junior scientists. Prior experience owning projects end to end is expected. Mentorship and learning budgets are provided.",
+  "skills": [
+   "Python",
+   "machine learning",
+   "statistics",
+   "experimentation",
+   "leadership"
+  ],
+  "min_experience_years": 6
+ },
+ {
+  "title": "Senior Data Scientist",
+  "company": "Pixelforge",
+  "location": "Pune",
+  "description": "Design experiments, set the modelling roadmap and communicate results to executives. Prior experience owning projects end to end is expected. You will work in a small, collaborative team.",
+  "skills": [
+   "Python",
+   "machine learning",
+   "experimentation",
+   "leadership"
+  ],
+  "min_experience_years": 6
+ },
+ {
+  "title": "Senior Data Scientist",
+  "company": "Paperplane",
+  "location": "Noida",
+  "description": "Design experiments, set the modelling roadmap and communicate results to executives. Prior experience owning projects end to end is expected. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "Python",
+   "machine learning",
+   "statistics",
+   "experimentation",
+   "leadership",
+   "SQL"
+  ],
+  "min_experience_years": 6
+ },
+ {
+  "title": "Senior Data Scientist",
+  "company": "Redwood Labs",
+  "location": "Remote",
+  "description": "Lead modelling projects from problem framing to production and mentor junior scientists. Prior experience owning projects end to end is expected. We value clear communication and curiosity.",
+  "skills": [
+   "Python",
+   "machine learning",
+   "statistics",
+   "experimentation",
+   "leadership",
+   "SQL"
+  ],
+  "min_experience_years": 6
+ },
+ {
+  "title": "AI Product Analyst",
+  "company": "Finlytics",
+  "location": "Remote",
+  "description": "Run experiments on product changes and turn usage data into recommendations for the roadmap. Around 3 years of relevant experience is preferred. We value clear communication and curiosity.",
+  "skills": [
+   "SQL",
+   "Python",
+   "product analytics",
+   "metrics",
+   "statistics"
+  ],
+  "min_experience_years": 3
+ },
+ {
+  "title": "AI Product Analyst",
+  "company": "Mosaic Software",
+  "location": "Pune",
+  "description": "Define metrics for AI-powered features, analyse user behaviour and work with engineers to improve quality. Around 1 year of relevant experience is preferred. The role includes regular code and design reviews.",
+  "skills": [
+   "SQL",
+   "Python",
+   "product analytics",
+   "A/B testing",
+   "metrics"
+  ],
+  "min_experience_years": 1
+ },
+ {
+  "title": "AI Product Analyst",
+  "company": "Redwood Labs",
+  "location": "Bengaluru",
+  "description": "Define metrics for AI-powered features, analyse user behaviour and work with engineers to improve quality. Around 2 years of relevant experience is preferred. The team ships in short iterations with frequent feedback.",
+  "skills": [
+   "SQL",
+   "Python",
+   "product analytics",
+   "A/B testing",
+   "metrics",
+   "statistics"
+  ],
+  "min_experience_years": 2
+ },
+ {
+  "title": "AI Product Analyst",
+  "company": "Aurora Tech",
+  "location": "Mumbai",
+  "description": "Define metrics for AI-powered features, analyse user behaviour and work with engineers to improve quality. Around 1 year of relevant experience is preferred. You will work in a small, collaborative team.",
+  "skills": [
+   "SQL",
+   "Python",
+   "product analytics",
+   "A/B testing",
+   "metrics"
+  ],
+  "min_experience_years": 1
+ }
+]
