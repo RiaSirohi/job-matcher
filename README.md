@@ -81,6 +81,14 @@ curl -s -X POST http://127.0.0.1:8000/match \
 
 The response contains `candidate_summary`, `matches` (job id, title, company, score, matched skills, missing skills, reasoning) and `applied_filters`. Interactive docs: http://127.0.0.1:8000/docs
 
+## Tests
+
+```bash
+python -m pytest -q
+```
+
+The suite checks schemas, constraint extraction (with a fake LLM), the filter heuristics and fallbacks, skill matching, the API, and the SQL filters. The database tests need a seeded Postgres and skip themselves otherwise. They verify behaviour, not the quality of the matches; that is what the evaluation below is for.
+
 ## Evaluation
 
 All numbers below come from a **synthetic** evaluation; read the limitations before quoting any of them.
@@ -145,7 +153,7 @@ Averages are weighted from per-group figures and are approximate. The v1 agent's
 - **Whole-resume embedding.** The embedding model truncates long inputs (about 256 tokens), and mixed profiles can pull results toward the wrong role (a resume leading with a Flask app was matched to backend jobs).
 - **Hard filters on thin data.** When few postings pass the filters, weak matches fill the list. There is no minimum-similarity cutoff.
 - **Local model dependence.** All LLM results come from one small local model. Another model would need the evaluation re-run.
-- Not built: authentication, rate limiting, Docker packaging, automated tests.
+- Not built: authentication, rate limiting, Docker packaging. The automated tests cover code mechanics only (see Tests), not match quality.
 
 ## Design history
 
@@ -158,6 +166,5 @@ Measured against simpler baselines, the useful part of the LLM turned out to be 
 - Independent test set: resumes written by someone else, with generous labels written before any run
 - Minimum-similarity cutoff; synonym-aware skill matching
 - Larger, real job data
-- Pytest tests for schemas, filters and `/health`
 - Docker packaging, tested before it is claimed
 - Re-run the evaluation with a larger or hosted model
