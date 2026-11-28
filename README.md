@@ -81,6 +81,8 @@ curl -s -X POST http://127.0.0.1:8000/match \
 
 The response contains `candidate_summary`, `matches` (job id, title, company, score, matched skills, missing skills, reasoning) and `applied_filters`. Interactive docs: http://127.0.0.1:8000/docs
 
+![Demo: a Pune-only fresher resume returns Pune jobs, with the detected filters shown](docs/demo.png)
+
 ## Tests
 
 ```bash
